@@ -1,117 +1,35 @@
-\<h1 align="center">Hi 👋, I'm Krishna Yadav\</h1>
-\<h3 align="center">🚀 Full Stack Developer | MERN Stack Developer | Content Creator\</h3>
+<h1 align="center">Hi 👋, I'm Krishna Yadav</h1>
+<h3 align="center">A passionate fullstack developer from India</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+from+India;Building+Modern+Web+Applications;MERN+Stack+Developer;Learning+Content+Creation;Turning+Ideas+Into+Digital+Products](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer+from+India;Building+Modern+Web+Applications;MERN+Stack+Developer;Learning+Content+Creation;Turning+Ideas+Into+Digital+Products)" alt="Typing SVG" />
-\</p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=krishnayadav07&label=Profile%20views&color=0e75b6&style=flat" alt="krishnayadav07" /> </p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/krishnayadav07](https://github.com/krishnayadav07)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=krishnayadav07&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=krishnayadav07\&label=PROFILE+VIEWS\&color=0e75b6\&style=for-the-badge)" alt="Profile Views"/>
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/krishnayadav07?tab=followers](https://github.com/krishnayadav07?tab=followers)">
-&#x20;   \<img src="[https://img.shields.io/github/followers/krishnayadav07?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/krishnayadav07?label=Followers\&style=for-the-badge\&color=blue)" alt="Followers"/>
-&#x20; \</a>
-\</p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=krishnayadav07" alt="krishnayadav07" /></a> </p>
 
----
+- 🔭 I’m currently working on **News website**
 
-## 👨‍💻 About Me
+- 🌱 I’m currently learning **Content Creation**
 
-```javascript
-const krishna = {
-    name: "Krishna Yadav",
-    username: "krishnayadav07",
-    location: "India 🇮🇳",
-    role: "Full Stack Developer",
-    currentlyWorkingOn: ["News Website", "CRM Website"],
-    currentlyLearning: ["Content Creation"],
-    skills: ["MERN Stack", "REST APIs", "Frontend Development", "Backend Development"],
-    lookingToCollaborateOn: "CRM Projects",
-    askMeAbout: ["Full Stack Development", "Web Development"],
-    hobbies: ["Coding", "Content Creation", "Exploring Technology"],
-    email: "officialkrishna2483@gmail.com"
-};
-```
+- 👯 I’m looking to collaborate on **Crm website**
 
-- 🔭 Currently working on **News Website**
-- 🌱 Currently learning **Content Creation**
-- 👯 Looking to collaborate on **CRM Website Projects**
-- 💬 Ask me about **Full Stack & MERN Development**
-- 🤝 Interested in building scalable web applications
-- ⚡ Fun fact: **I'm also a Content Creator!**
+- 🤝 I’m looking for help with **Crm website**
 
----
+- 💬 Ask me about **Fullstack development**
 
-## 🛠️ Tech Stack & Tools
+- 📫 How to reach me **officialkrishna2483@gmail.com**
 
-### Frontend Development
+- ⚡ Fun fact **I am content creator**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,ts](https://skillicons.dev/icons?i=html,css,js,react,tailwind,ts)" />
-\</p>
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/krishna yadav" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="krishna yadav" height="30" width="40" /></a>
+<a href="https://instagram.com/crisshxu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="crisshxu" height="30" width="40" /></a>
+</p>
 
-### Backend Development
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql)" />
-\</p>
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=krishnayadav07&show_icons=true&locale=en&layout=compact" alt="krishnayadav07" /></p>
 
-### Tools & Platforms
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=krishnayadav07&show_icons=true&locale=en" alt="krishnayadav07" /></p>
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,npm](https://skillicons.dev/icons?i=git,github,postman,vscode,npm)" />
-\</p>
-
-### Mobile Development
-
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=react](https://skillicons.dev/icons?i=react)" />
-\</p>
-
----
-
-## 📊 GitHub Analytics
-
-\<p align="center">
-&#x20; \<img width="49%" src="[https://ghstats.dev/api/card?username=krishnayadav07&theme=tokyonight](https://ghstats.dev/api/card?username=krishnayadav07\&theme=tokyonight)" alt="GitHub Statistics"/>
-&#x20; \<img width="49%" src="[https://ghstats.dev/api/card?username=krishnayadav07&theme=tokyonight&layout=compact](https://ghstats.dev/api/card?username=krishnayadav07\&theme=tokyonight\&layout=compact)" alt="GitHub Analytics Compact"/>
-\</p>
-
-## 🔥 Contribution Streak
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=krishnayadav07&theme=tokyonight&hide_border=true&border_radius=10](https://streak-stats.demolab.com?user=krishnayadav07\&theme=tokyonight\&hide_border=true\&border_radius=10)" alt="GitHub Contribution Streak"/>
-\</p>
-
-## 📈 Contribution Activity Graph
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/krishnayadav07](https://github.com/krishnayadav07)">
-&#x20;   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=krishnayadav07&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=krishnayadav07\&theme=tokyo-night\&hide_border=true\&area=true)" alt="GitHub Activity Graph" width="100%"/>
-&#x20; \</a>
-\</p>
-
----
-
-## 🏆 GitHub Achievements
-
-\<p align="center">   \<a href="[https://github.com/krishnayadav07?tab=achievements](https://github.com/krishnayadav07?tab=achievements)">     \<img src="[https://img.shields.io/badge/View-GitHub%20Achievements-blue?style=for-the-badge&logo=github](https://img.shields.io/badge/View-GitHub%20Achievements-blue?style=for-the-badge\&logo=github)" alt="GitHub Achievements"/>   \</a> \</p>
-
----
-
-## 🚀 Featured Projects
-
-\<table> \<tr> \<td width="50%"> \<h3 align="center">📰 News Website\</h3> \<p align="center"> A news platform project focused on delivering news content through a modern web experience. \</p> \<p align="center"> \<img src="[https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square](https://img.shields.io/badge/Status-In%20Progress-orange?style=flat-square)"/> \</p> \</td> \<td width="50%"> \<h3 align="center">💼 CRM Website\</h3> \<p align="center"> A CRM platform project focused on customer management, business workflows and productivity. \</p> \<p align="center"> \<img src="[https://img.shields.io/badge/Status-Collaboration%20Wanted-blue?style=flat-square](https://img.shields.io/badge/Status-Collaboration%20Wanted-blue?style=flat-square)"/> \</p> \</td> \</tr> \</table>
-
----
-
-## 🤝 Connect With Me
-
-\<p align="center">   \<a href="[https://github.com/krishnayadav07](https://github.com/krishnayadav07)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://instagram.com/crisshxu](https://instagram.com/crisshxu)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/>   \</a>   \<a href="mailto\:officialkrishna2483\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
-
-\<p align="center">   💬 Open to collaborations, opportunities and exciting projects! \</p>
-
-\<h3 align="center">⚡ Code • Create • Innovate • Repeat ⚡\</h3>
-
-\<p align="center">   ⭐ If you like my work, consider following me on GitHub! \</p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=krishnayadav07&" alt="krishnayadav07" /></p>
